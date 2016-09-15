@@ -1,4 +1,3 @@
-
 # Team and Title Details #
 ----
 ## Battleships ##
@@ -13,5 +12,3 @@
 
 ----
 # Assets #
-
-----
