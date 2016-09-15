@@ -1,6 +1,6 @@
 # Team and Title Details #
 ----
-##Battleships:ship:##
+##:ship:Battleships:ship:##
 ----
 # Overview of the gameplay #
 
