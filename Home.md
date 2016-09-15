@@ -1,21 +1,21 @@
 
 
-
-#Team and Title Details#
 ----
-  ##Battleships##
+# Team and Title Details #
+----
+  ## Battleships ##
 ----
 
 
-#Overview of the gameplay#
+# Overview of the gameplay #
 
-***
-#User Interface#
+----
+# User Interface #
 
-***
-#Gameplay#
+---- 
+# Gameplay #
 
-***
-#Assets#
+----
+# Assets #
 
-***
+----
