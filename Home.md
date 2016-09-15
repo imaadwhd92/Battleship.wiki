@@ -1,11 +1,12 @@
 
-***
+
 
 #Team and Title Details#
+----
+  ##Battleships##
+----
 
-     #Battleships#
 
-***
 #Overview of the gameplay#
 
 ***
