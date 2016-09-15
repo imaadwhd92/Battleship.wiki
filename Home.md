@@ -1,7 +1,8 @@
 # Team and Title Details #
-![](Battleship.wiki/images/game.png)
-----
+
 ##:ship:BATTLESHIPS:ship:##
+
+![](Battleship.wiki/images/game.png)
 ----
 
 # Overview of the gameplay #
