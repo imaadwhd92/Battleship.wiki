@@ -2,7 +2,7 @@
 
 ##:ship:BATTLESHIPS:ship:##
 
-[(images/board.png)]
+![](images/board.png)
 ----
 
 # Overview of the gameplay #
