@@ -2,7 +2,7 @@
 
 ##:ship:BATTLESHIPS:ship:##
 
-![](Battleship.wiki/images/game.png)
+![](Battleship.wiki/images/board.png)
 ----
 
 # Overview of the gameplay #
