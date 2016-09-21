@@ -14,7 +14,9 @@ Battleships is a world famous game played with two users. Originally it was a ga
 # Game Sreens and Flow#
 ----
 # User Interface #
- When the Game is launched the user will be greeted with the battleships opening screen and logo.Next the user will enter  the main menu screen with the menu options such as play game, options, high scores and settings (for sounds) and also the "how to play" / game instructions menu.
+
+When the Game is launched the user will be greeted with the battleships opening screen and logo.Next the user will enter  the main menu screen with the menu options such as play game, options, high scores and settings (for sounds) and also the "how to play" / game instructions menu.
+
 ---- 
 # Gameplay #
 The game is played by secretly arranging the ships on the primary grid. Each ship is set on a number of squares on the grid, placed either vertically or horizontally. The number of squares a ship occupies depends on the ships size. Only one ship can occupy a square on the grid at a time, overlapping is not allowed. The number and variants of ships are equal for both the players in a game. The users have to drag and drop the ships into squares of the grid. One players ships are hidden from the other player, if the player hits the correct coordinate that their opponent has placed their ship, it will be crossed with red. If one player places the correct coordinate of the opponents ship, that is an attack and the ship will be sunk, you will notice this in the game with an explosion animation in red. The winner will be selected depending on the number of opponents ships they sink and points are given accordingly.
