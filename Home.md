@@ -9,6 +9,7 @@ Battleships is a world famous game played with two users. Originally it was a ga
 * Target Platform -Windows 7 and above
 * Visual Style - 2D game with animations
 * Audio Style - This game consists of game sounds in the gameboard/play screen and sounds in the background & splash-screen
+****
 ----
 # Game Sreens and Flow#
 ----
