@@ -6,9 +6,9 @@
 
 # Overview of the Gameplay #
 Battleships is a world famous game played with two users. Originally it was a game played on paper with two users on either side.Later it was developed into a board game. The game is played between two users sinking each others ships and points are given according to the number of ships sunk and types of ships.The game is played without knowing the opponents positions.
-Target Platform -Windows 7 and above.
-Visual Style - 2D game with animations 
-Audio Style - This game consists of game sounds in the gameboard/play screen and sounds in the background &      splash-screen
+*Target Platform -Windows 7 and above
+*Visual Style - 2D game with animations 
+*Audio Style - This game consists of game sounds in the gameboard/play screen and sounds in the background & splash-screen
 ----
 # Game Sreens and Flow#
 ----
