@@ -4,7 +4,7 @@
  * Chandima Wijebandara-
  
 ##:ship:BATTLESHIPS:ship:##
-![](wiki/images/game.png)
+ ![](wiki/images/game.png)
 ----
 
 # Overview of the Gameplay #
