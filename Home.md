@@ -1,7 +1,7 @@
 # Team and Title Details #
- * Malin Anushanga Jayaweera- 
+ * Malin Anushanga Jayaweera -100061968 
  * Imaad Wahid -4324366
- * Chandima Wijebandara-
+ * Chandima Wijebandara -4305817
  
 ##:ship:BATTLESHIPS:ship:##
  ![](wiki/images/game.png)
@@ -27,3 +27,18 @@ The game is played by secretly arranging the ships on the primary grid. Each shi
 
 ----
 # Assets #
+
+**Images**
+
+* Main menu related images
+* Game board image
+* Images of the ships
+* Background images
+
+
+**Sounds**
+
+* Startup sound
+* Menu background sound
+* Game effect sounds
+* High score sound
