@@ -1,5 +1,8 @@
 # Team and Title Details #
-
+ Malin Anushanga Jayaweera- 
+ Imaad Wahid -4324366
+ Chandima Wijebandara-
+ 
 ##:ship:BATTLESHIPS:ship:##
 ![](wiki/images/game.png)
 ----
