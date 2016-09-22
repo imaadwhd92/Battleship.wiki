@@ -28,10 +28,30 @@ Battleships is a world famous game played with two users. Originally it was a ga
 * Audio Style - This game consists of game sounds in the gameboard/play screen and sounds in the background & splash-screen
 
 ----
-# Game Sreens and Flow#
--Intro/Splash screen
+# Game Screen and Flow#
+*Intro/Splash screen
 
-![](wiki/images/about.png)
+![](wiki/images/intro.JPG)
+
+*Main Menu
+
+![](wiki/images/menu.JPG)
+
+*Settings (you can choose level of the game and change)
+
+
+![](wiki/images/settings.JPG)
+
+*Types of the game
+
+![](wiki/images/choose_game.JPG)
+
+*About the game
+
+![](wiki/images/about.JPG)
+
+* In game screen
+
 ![](wiki/images/game_02.jpg)
 
 ----
