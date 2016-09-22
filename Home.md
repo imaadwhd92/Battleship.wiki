@@ -5,15 +5,15 @@
 
  * Imaad Wahid -4324366
 
-![Imaad](wiki/images/imaad.jpg)
+![](wiki/images/imaad.jpg)
 
  * Chandima Wijebandara -4305817
 
-![Chandima](wiki/images/chandima.jpg)
+![](wiki/images/chandima.jpg)
 
  * Bexultan Kuandyk - 4325222
 
-![Beka](wiki/images/beka.jpg)
+![](wiki/images/beka.jpg)
 
 ##:ship:BATTLESHIPS:ship:##
  ![](wiki/images/game.png)
