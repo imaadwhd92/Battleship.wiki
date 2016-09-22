@@ -1,19 +1,19 @@
 # Team and Title Details #
  * Malin Anushanga Jayaweera -100061968 
 
-![Malin](wiki/images/malin.jpg)
+![Malin](wiki/images/Malin.jpg)
 
  * Imaad Wahid -4324366
 
-![](wiki/images/imaad.jpg)
+![](wiki/images/Imaad.jpg)
 
  * Chandima Wijebandara -4305817
 
-![](wiki/images/chandima.jpg)
+![](wiki/images/Chandima.jpg)
 
  * Bexultan Kuandyk - 4325222
 
-![](wiki/images/beka.jpg)
+![](wiki/images/Beka.jpg)
 
 ##:ship:BATTLESHIPS:ship:##
  ![](wiki/images/game.png)
