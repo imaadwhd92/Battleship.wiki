@@ -55,6 +55,8 @@ Battleships is a world famous game played with two users. Originally it was a ga
 ![](wiki/images/game_02.jpg)
 
 ----
+##Flowchart##
+![](wiki/images/fsh.png)
 # User Interface #
 
 When the Game is launched the user will be greeted with the battleships opening screen and logo.Next the user will enter the main menu screen with the menu options such as play game, options, high scores and settings (for sounds) and also the "how to play" / game instructions menu.
