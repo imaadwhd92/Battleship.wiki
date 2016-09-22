@@ -31,7 +31,7 @@ Battleships is a world famous game played with two users. Originally it was a ga
 # Game Screen and Flow#
 -Intro/Splash screen
 
-![](images/about.jpg)
+![](wiki/images/about.JPG)
 
 
 ![](wiki/images/game_02.jpg)
