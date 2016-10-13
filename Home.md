@@ -52,7 +52,7 @@ Battleships is a world famous game played with two users. Originally it was a ga
 
 * In game screen*
 
-![](wiki/images/gameboard.jpg)
+![](wiki/images/gameboard.JPG)
 
 ----
 ##Flowchart##
