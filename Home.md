@@ -84,7 +84,7 @@ The game is played by secretly arranging the ships on the primary grid. Each shi
 * Game effect sounds
 * High score sound
 
-#Types of files in the code#
+###Types of files in the code###
 
 * Deployment Controller:
 * Discovery Controller:
