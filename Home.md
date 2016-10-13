@@ -84,15 +84,15 @@ The game is played by secretly arranging the ships on the primary grid. Each shi
 * Game effect sounds
 * High score sound
 
-##Types of files in the code##
+#Types of files in the code#
 
-* Deployment Controller:
-* Discovery Controller:
-* Ending Game Controller:
-* Game Controller:
-* Game Logic:
-* Game Resources:
-* Game State:
-* High Score Controller:
-* Menu Controller:
-* Utility Functions:
+* Deployment Controller:This controls the players' actions during the deployment phase.
+* Discovery Controller: Helps handle the battle phase.
+* Ending Game Controller: Responsible for managing the interactions at the end of a game
+* Game Controller: Responsible for controlling the game, managing user input, and displaying the current state of the game.
+* Game Logic: Loads resources, loops the game and helps free resources and close audio to end the program.
+* Game Resources: Helps store all the media resources such as images, fonts, sound and music.
+* Game State: Represents the state of the game play, controls actions and views the display to the player.
+* High Score Controller: Controls displaying and collecting high score data.
+* Menu Controller: Handles the drawing and user interactions from the menus in the game, including main menu, game menu and settings menu.
+* Utility Functions: Uses a number of utility methods for drawing and interacting with the mouse.
